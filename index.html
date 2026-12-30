@@ -2292,7 +2292,7 @@
     }
     .more-stuff-list {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px;
     }
     .more-stuff-item {
@@ -2352,6 +2352,9 @@
         padding: 24px 20px;
         border-radius: 28px;
       }
+    }
+    @media (max-width: 1024px) {
+      #top .hero-art { display: none !important; }
     }
   </style>
 </head>
@@ -2575,13 +2578,6 @@
               <h3>More Stuff</h3>
             </div>
             <div class="more-stuff-list">
-              <a class="more-stuff-item" href="https://github.com/csehsaan/ehsaanflow" target="_blank">
-                <div>
-                  <b>EhsaanFlow</b>
-                  <span>Streamlined project management and task organizer.</span>
-                </div>
-                <md-icon>open_in_new</md-icon>
-              </a>
               <a class="more-stuff-item" href="https://github.com/csehsaan/ehsaanqr" target="_blank">
                 <div>
                   <b>EhsaanQR</b>
