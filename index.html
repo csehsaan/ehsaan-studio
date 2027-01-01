@@ -2377,6 +2377,19 @@
     .footer-brand img {
       border: none !important;
     }
+    .topbar .actions {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 4px !important;
+      flex-shrink: 0 !important;
+      position: relative;
+      z-index: 5;
+    }
+    .topbar .actions md-icon-button {
+      pointer-events: auto !important;
+      cursor: pointer !important;
+    }
   </style>
 </head>
 <body>
@@ -2396,7 +2409,7 @@
       </nav>
 
       <div class="actions">
-                <md-icon-button id="palette-btn" onclick="document.getElementById('appearance-scrim').classList.add('open')" aria-label="Appearance settings" title="Appearance">
+                <md-icon-button id="palette-btn" onclick="var s=document.getElementById('appearance-scrim');if(s){s.classList.add('open');s.style.display='flex';}" aria-label="Appearance settings" title="Appearance">
           <md-icon>palette</md-icon>
         </md-icon-button>
                 
@@ -3097,7 +3110,7 @@
     <div class="appearance-dialog">
       <div class="appearance-head">
         <h3 id="appearance-title">Appearance</h3>
-        <md-icon-button id="appearance-close" onclick="document.getElementById('appearance-scrim').classList.remove('open')" aria-label="Close">
+        <md-icon-button id="appearance-close" onclick="var s=document.getElementById('appearance-scrim');if(s){s.classList.remove('open');s.style.display='';}" aria-label="Close">
           <md-icon>close</md-icon>
         </md-icon-button>
       </div>
